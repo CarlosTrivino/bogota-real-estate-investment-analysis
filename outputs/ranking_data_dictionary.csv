@@ -1,0 +1,11 @@
+﻿field,definition
+balanced_rank,Final rank for the 55% income / 45% appreciation-proxy profile
+gross_yield_m2,Annualized median rent per m² divided by median sale price per m²
+price_to_rent_years_m2,Reciprocal of gross yield per m²; implied years of gross rent
+yield_ci_low,2.5th percentile of the stratified bootstrap gross-yield distribution
+yield_ci_high,97.5th percentile of the stratified bootstrap gross-yield distribution
+income_final_score,Income percentile score after reliability adjustment
+appreciation_final_score,Proxy-based appreciation score after reliability adjustment
+balanced_final_score,Weighted income/appreciation score after reliability adjustment
+reliability_score,0–100 coverage and sample-comparability score
+conviction_tier,"Priority, Watchlist, or Exploratory screening tier"
